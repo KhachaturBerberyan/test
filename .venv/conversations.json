@@ -1,0 +1,19 @@
+[
+  {
+    "title": "Chat title",
+    "mapping": {
+      "id1": {
+        "message": {
+          "author": {"role": "user"},
+          "content": {"parts": ["How do I write Python?"]}
+        }
+      },
+      "id2": {
+        "message": {
+          "author": {"role": "assistant"},
+          "content": {"parts": ["You can start with..."]}
+        }
+      }
+    }
+  }
+]

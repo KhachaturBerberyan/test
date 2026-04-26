@@ -1,0 +1,9 @@
+# created by virtualenv automatically
+bin
+chroma_db
+lib
+share
+
+.env
+*.xml
+*.iml
